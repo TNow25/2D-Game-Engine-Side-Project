@@ -1,1 +1,57 @@
-﻿LINK : fatal error LNK1104: cannot open file 'kernel32.lib'
+﻿  glm.cpp
+  imgui.cpp
+  imgui_demo.cpp
+  imgui_draw.cpp
+  imgui_sdl.cpp
+  imgui_widgets.cpp
+  AssetStore..cpp
+  ECS.cpp
+  Game.cpp
+C:\Users\tyler\source\repos\2DGameEngine\2D-Game-Engine-Side-Project\2DGameEngine\src\Systems\MovementSystem.h(36,49): warning C4244: '+=': conversion from 'double' to 'T', possible loss of data
+C:\Users\tyler\source\repos\2DGameEngine\2D-Game-Engine-Side-Project\2DGameEngine\src\Systems\MovementSystem.h(36,49): warning C4244:         with
+C:\Users\tyler\source\repos\2DGameEngine\2D-Game-Engine-Side-Project\2DGameEngine\src\Systems\MovementSystem.h(36,49): warning C4244:         [
+C:\Users\tyler\source\repos\2DGameEngine\2D-Game-Engine-Side-Project\2DGameEngine\src\Systems\MovementSystem.h(36,49): warning C4244:             T=float
+C:\Users\tyler\source\repos\2DGameEngine\2D-Game-Engine-Side-Project\2DGameEngine\src\Systems\MovementSystem.h(36,49): warning C4244:         ]
+  (compiling source file 'src/Game/Game.cpp')
+  
+C:\Users\tyler\source\repos\2DGameEngine\2D-Game-Engine-Side-Project\2DGameEngine\src\Systems\MovementSystem.h(37,49): warning C4244: '+=': conversion from 'double' to 'T', possible loss of data
+C:\Users\tyler\source\repos\2DGameEngine\2D-Game-Engine-Side-Project\2DGameEngine\src\Systems\MovementSystem.h(37,49): warning C4244:         with
+C:\Users\tyler\source\repos\2DGameEngine\2D-Game-Engine-Side-Project\2DGameEngine\src\Systems\MovementSystem.h(37,49): warning C4244:         [
+C:\Users\tyler\source\repos\2DGameEngine\2D-Game-Engine-Side-Project\2DGameEngine\src\Systems\MovementSystem.h(37,49): warning C4244:             T=float
+C:\Users\tyler\source\repos\2DGameEngine\2D-Game-Engine-Side-Project\2DGameEngine\src\Systems\MovementSystem.h(37,49): warning C4244:         ]
+  (compiling source file 'src/Game/Game.cpp')
+  
+C:\Users\tyler\source\repos\2DGameEngine\2D-Game-Engine-Side-Project\2DGameEngine\src\ECS\ECS.h(141,19): warning C4267: 'return': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'src/Game/Game.cpp')
+      C:\Users\tyler\source\repos\2DGameEngine\2D-Game-Engine-Side-Project\2DGameEngine\src\ECS\ECS.h(141,19):
+      the template instantiation context (the oldest one first) is
+          C:\Users\tyler\source\repos\2DGameEngine\2D-Game-Engine-Side-Project\2DGameEngine\src\Game\Game.cpp(199,13):
+          see reference to function template instantiation 'void Entity::AddComponent<AnimationComponent,>(void)' being compiled
+          C:\Users\tyler\source\repos\2DGameEngine\2D-Game-Engine-Side-Project\2DGameEngine\src\ECS\ECS.h(432,12):
+          see reference to function template instantiation 'void Registry::AddComponent<AnimationComponent,>(Entity)' being compiled
+          C:\Users\tyler\source\repos\2DGameEngine\2D-Game-Engine-Side-Project\2DGameEngine\src\ECS\ECS.h(326,29):
+          while compiling class template member function 'std::shared_ptr<IPool> &std::shared_ptr<IPool>::operator =(std::shared_ptr<_Ty2> &&) noexcept'
+          C:\Users\tyler\source\repos\2DGameEngine\2D-Game-Engine-Side-Project\2DGameEngine\src\ECS\ECS.h(326,29):
+          while processing the default template argument of 'std::shared_ptr<IPool> &std::shared_ptr<IPool>::operator =(std::shared_ptr<_Ty2> &&) noexcept'
+          C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\memory(1709,88):
+          see reference to class template instantiation 'std::_SP_pointer_compatible<Pool<AnimationComponent>,IPool>' being compiled
+          C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\memory(1501,62):
+          see reference to class template instantiation 'std::is_convertible<_Yty *,_Ty *>' being compiled
+          with
+          [
+              _Yty=Pool<AnimationComponent>,
+              _Ty=IPool
+          ]
+          C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\type_traits(323,39):
+          see reference to class template instantiation 'Pool<AnimationComponent>' being compiled
+          C:\Users\tyler\source\repos\2DGameEngine\2D-Game-Engine-Side-Project\2DGameEngine\src\ECS\ECS.h(139,6):
+          while compiling class template member function 'int Pool<AnimationComponent>::GetSize(void) const'
+              C:\Users\tyler\source\repos\2DGameEngine\2D-Game-Engine-Side-Project\2DGameEngine\src\ECS\ECS.h(334,2):
+              see the first reference to 'Pool<AnimationComponent>::GetSize' in 'Registry::AddComponent'
+              C:\Users\tyler\source\repos\2DGameEngine\2D-Game-Engine-Side-Project\2DGameEngine\src\ECS\ECS.h(432,12):
+              see the first reference to 'Registry::AddComponent' in 'Entity::AddComponent'
+  
+  Logger.cpp
+  Main.cpp
+  Generating Code...
+LINK : fatal error LNK1104: cannot open file 'kernel32.lib'
